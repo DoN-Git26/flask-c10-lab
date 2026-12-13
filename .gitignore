@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+instance/
+*.db
+Pipfile.lock
